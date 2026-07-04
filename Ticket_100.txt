@@ -1,0 +1,10 @@
+========== MOVIE TICKET ==========
+Booking ID : 100
+Customer : nithin
+Movie : rrr
+Theatre : PVR
+Show Date : 16-08-2026
+Show Time : 18
+Seats : [A1, A2]
+Amount : ₹1200.0
+Status : BOOKED
